@@ -13,6 +13,7 @@ build:
 
 test: build/test
 	./build/test
+	! command -v archmap >/dev/null || archmap check .
 
 bench: build/bench
 	./build/bench
