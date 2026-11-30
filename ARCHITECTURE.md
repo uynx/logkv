@@ -1,3 +1,5 @@
+Design: approved 2026-11-30 0254da7a17b5
+
 ## Design
 
 ```mermaid
